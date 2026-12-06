@@ -1,0 +1,17 @@
+﻿<ContentPage x:Class="Examen03.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label Text="Mi primera app" FontSize="26" HorizontalOptions="Center"></Label>
+
+            <Entry x:Name="txtNombre" Placeholder="Escribe tu nombre"></Entry>
+
+            <Button Text="Saludar" Clicked="onSaludar"></Button>
+
+            <Label x:Name="lblResultado" FontSize="18"></Label>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
